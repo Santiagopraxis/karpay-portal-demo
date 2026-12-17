@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="-36.3 -213.3 979.6 979.6"><defs>
+    
+    <linearGradient id="Degradado_sin_nombre_14" data-name="Degradado sin nombre 14" x1="546.58" y1="258.47" x2="769.91" y2="-40.89" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fe161f"></stop>
+      <stop offset="1" stop-color="#feaf2a"></stop>
+    </linearGradient>
+    <linearGradient id="Degradado_sin_nombre_29" data-name="Degradado sin nombre 29" x1="332.09" y1="601.04" x2="600.56" y2="289.81" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ff3823"></stop>
+      <stop offset=".32" stop-color="#fe161f"></stop>
+      <stop offset="1" stop-color="#feaf2a"></stop>
+    </linearGradient>
+    <linearGradient id="Degradado_sin_nombre_15" data-name="Degradado sin nombre 15" x1="952.24" y1="253.75" x2="2964.39" y2="253.75" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#0067b1"></stop>
+      <stop offset="1" stop-color="#092481"></stop>
+    </linearGradient>
+    <linearGradient id="Degradado_sin_nombre_15-2" data-name="Degradado sin nombre 15" y1="253.26" y2="253.26" xlink:href="#Degradado_sin_nombre_15"></linearGradient>
+    <linearGradient id="Degradado_sin_nombre_15-3" data-name="Degradado sin nombre 15" y1="253.1" y2="253.1" xlink:href="#Degradado_sin_nombre_15"></linearGradient>
+    <linearGradient id="Degradado_sin_nombre_15-4" data-name="Degradado sin nombre 15" y1="252.81" x2="2964.39" y2="252.81" xlink:href="#Degradado_sin_nombre_15"></linearGradient>
+    <linearGradient id="Degradado_sin_nombre_15-5" data-name="Degradado sin nombre 15" y1="540.4" y2="540.4" xlink:href="#Degradado_sin_nombre_15"></linearGradient>
+    <linearGradient id="Degradado_sin_nombre_15-6" data-name="Degradado sin nombre 15" y1="540.64" y2="540.64" xlink:href="#Degradado_sin_nombre_15"></linearGradient>
+    <linearGradient id="Degradado_sin_nombre_15-7" data-name="Degradado sin nombre 15" y1="539.32" x2="2964.39" y2="539.32" xlink:href="#Degradado_sin_nombre_15"></linearGradient>
+    <linearGradient id="Degradado_sin_nombre_15-8" data-name="Degradado sin nombre 15" y1="540.62" y2="540.62" xlink:href="#Degradado_sin_nombre_15"></linearGradient>
+    <linearGradient id="Degradado_sin_nombre_15-9" data-name="Degradado sin nombre 15" y1="540.55" y2="540.55" xlink:href="#Degradado_sin_nombre_15"></linearGradient>
+    <linearGradient id="Degradado_sin_nombre_15-10" data-name="Degradado sin nombre 15" y1="540.46" y2="540.46" xlink:href="#Degradado_sin_nombre_15"></linearGradient>
+    <linearGradient id="Degradado_sin_nombre_15-11" data-name="Degradado sin nombre 15" y1="540.4" y2="540.4" xlink:href="#Degradado_sin_nombre_15"></linearGradient>
+    <linearGradient id="Degradado_sin_nombre_15-12" data-name="Degradado sin nombre 15" y1="540.35" y2="540.35" xlink:href="#Degradado_sin_nombre_15"></linearGradient>
+    <linearGradient id="Degradado_sin_nombre_15-13" data-name="Degradado sin nombre 15" y1="254.61" y2="254.61" xlink:href="#Degradado_sin_nombre_15"></linearGradient>
+  </defs><g><path fill="url(#Degradado_sin_nombre_14)" d="M907.07,1.28l-149.6,215.99c-30.18,43.52-68.59,75.77-113.79,105.02,3.61,3.13,7.14,6.52,10.53,10.13-59.21-59.87-205.5-96.03-262.55-108.1,84.93,16.21,173.43-11.5,233.43-77.62l87.49-119.2C721.13,15.82,737.83-.13,753.9,0l153.17,1.28Z"></path><path fill="url(#Degradado_sin_nombre_29)" d="M826.19,553.12l-162.93-.5c-10.74-.03-20.78-5.25-26.96-14.03-7.78-11.06-19.34-27.03-31.1-41.71-59.67-74.43-122.65-113.93-223-119.13-128.85-6.7-247.62,43.61-327.53,140.57-14.32,17.36-32.86,29.69-54.67,19.03L336.82,70.66c5.64-3.83,18.59,5.95,21.37,10.84,10.79,19.29-16.3,47.4-17.93,89.47-.79,20.66,9.21,42.64,31.36,48.72.4.09.75.22,1.15.31,2.38.79,4.98,1.45,7.75,2.03.7.13,1.5.31,2.25.44h.09c.66.13,1.32.26,2.03.44,1.45.35,2.91.66,4.41.92.79.13,1.59.31,2.38.48,57.05,12.07,203.34,48.24,262.55,108.1.48.44.92.93,1.37,1.37l1.1,1.23,6.56,7.49.26.31c3.7,4.36,7.36,8.94,11.01,13.7l151.67,196.6Z"></path></g></svg>
